@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZAM-EPI-ALERT | Home Dashboard</title>
+  <!-- Auth protection -->
+  <script type="module" src="../js/auth.js"></script>
+  <link rel="json" href="../json/manifest.json">
+  <meta name="theme-color" content="#0D6E6E">
+  <!-- Google Font: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- stylesheet -->
+  <link rel="stylesheet" href="../css/styles.css">
+
+  <!-- Extra styles just for this page -->
+  <style>
+    .hero {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding-top: 5rem 2rem;
+      gap: 1rem;
+    }
+
+    p.hero-tag {
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--color-primary-light);
+    }
+
+    .hero h1 {
+      font-size: 2.8rem;
+      font-weight: 700;
+      line-height: 1.2;
+      max-width: 700px;
+      color: var(--color-card);
+    }
+
+    .hero h1 span {
+      color: var(--color-primary-light);
+    }
+
+    .hero p {
+      color: var(--color-card);
+      max-width: 550px;
+      font-size: 1rem;
+    }
+
+    .dashboard-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+      margin-top: 1rem;
+    }
+
+    .dashboard-card {
+      background: var(--color-card);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius);
+      padding: 2rem;
+      text-decoration: none;
+      color: var(--color-text);
+      transition: all 0.25s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .dashboard-card:hover {
+      border-color: var(--color-primary);
+      transform: translateY(-4px);
+      box-shadow: 0 8px 30px rgba(13,110,110,0.2);
+    }
+
+    .card-icon {
+      font-size: 2rem;
+    }
+
+    .card-title {
+      font-size: 1.1rem;
+      font-weight: 700;
+    }
+
+    .card-desc {
+      font-size: 0.85rem;
+      color: var(--color-text-muted);
+      line-height: 1.5;
+    }
+
+    .card-arrow {
+      margin-top: auto;
+      font-size: 0.85rem;
+      color: var(--color-primary-light);
+      font-weight: 600;
+    }
+  </style>
+</head>
+
+<body class="bg-1">
+  <div class="page-loader" id="page-loader"></div>
+  <!-- NAVIGATION BAR -->
+  <nav class="navbar">
+    <a href="index.html" class="navbar-brand">
+      <div class="logo-dot"></div>
+      <span>ZAM-<em>EPI</em>-ALERT</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="cholera.html">Cholera</a></li>
+      <li><a href="water.html">Water Data</a></li>
+      <li><a href="report.html">Report Incident</a></li>
+      <li><a href="map.html">Risk Map</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <p class="hero-tag">Lusaka Health & Utility Network</p>
+    <h1>Proactive Disease <span>Forecasting</span> for Zambia</h1>
+    <p>
+        ZAM-EPI-ALERT is a prototype that analyzes different data metrics: Environmental, Health and Commercial Utility data to output a possible outbreak prediction score that shows you how likely an outbreak will occur in a given area. 
+    </p>
+    <p style="color: var(--color-primary-light)">
+      Monitoring 3 locations within Lusaka: Matero, Chipata and Chaisa.
+    </p>
+  </section>
+
+  <!-- DASHBOARD CARDS -->
+  <div class="page-container">
+    <div class="dashboard-grid">
+
+      <a href="cholera.html" class="dashboard-card">
+        <div class="card-icon">🦠</div>
+        <div class="card-title">Cholera Dashboard</div>
+        <div class="card-desc">
+          View and log daily case counts by location. 
+          Run AI-powered outbreak predictions.
+        </div>
+        <div class="card-arrow">Open Dashboard →</div>
+      </a>
+
+      <a href="water.html" class="dashboard-card">
+        <div class="card-icon">💧</div>
+        <div class="card-title">Water Quality Data</div>
+        <div class="card-desc">
+          Log chlorine levels, production volumes, pumping hours, 
+          and rainfall. View historical trends.
+        </div>
+        <div class="card-arrow">Open Dashboard →</div>
+      </a>
+
+      <a href="report.html" class="dashboard-card">
+        <div class="card-icon">📍</div>
+        <div class="card-title">Report an Incident</div>
+        <div class="card-desc">
+          Public and field workers can report pipe bursts, 
+          sewage leaks, and contamination events.
+        </div>
+        <div class="card-arrow">Submit Report →</div>
+      </a>
+
+    </div>
+  </div>
+
+<script src="../js/pwa.js"></script>
+</body>
+</html>

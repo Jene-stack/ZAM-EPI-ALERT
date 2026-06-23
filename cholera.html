@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="theme-color" content="#0D6E6E">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZAM-EPI-ALERT | Cholera Dashboard</title>
+  <!-- Auth protection — must be first script -->
+  <script type="module" src="../js/auth.js"></script>
+  <link rel="json" href="../json/manifest.json">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+  <!-- Add to cholera.html, water.html, map.html head: -->
+<style>
+  /* Hide page until auth confirms access */
+  body { visibility: hidden; }
+</style>
+</head>
+<body>
+  <div class="page-loader" id="page-loader"></div>
+  <nav class="navbar">
+    <a href="index.html" class="navbar-brand">
+      <div class="logo-dot"></div>
+      <span>ZAM-<em>EPI</em>-ALERT</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="cholera.html" class="active">Cholera</a></li>
+      <li><a href="water.html">Water Data</a></li>
+      <li><a href="report.html">Report Incident</a></li>
+      <li><a href="map.html">Risk Map</a></li>
+    </ul>
+  </nav>
+
+  <div class="page-container">
+    <div class="page-header">
+      <h1 id="">Cholera Dashboard</h1>
+      <p>Log daily cases and run outbreak predictions</p>
+    </div>
+
+  <div class="split-layout">
+
+  <div class="card" id="entry-card">
+  <h3 style="font-size:0.8rem; font-weight: 800; text-transform:uppercase; 
+             letter-spacing:1px; color:var(--color-primary-light); 
+             margin-bottom:1.25rem;">
+    Log Daily Cases
+  </h3>
+
+  
+  <!-- date first, then location, then cases -->
+   <div id="cholera-banner" class="submit-banner"></div>
+ <div class="form-group">
+          <label for="c-date">Date</label>
+          <input type="date" id="c-date" class="form-control">
+          <span class="field-error" id="c-err-date">Please select a date.</span>
+      </div>
+  <div class="form-group">
+          <label for="c-location">Location</label>
+          <select id="c-location" class="form-control">
+            <option value="">— Select your location —</option>
+            <option value="Matero">Matero</option>
+            <option value="Chipata">Chipata</option>
+            <option value="Chaisa">Chaisa</option>
+          </select>
+          <span class="field-error" id="c-err-location">Please select a location.</span>
+        </div>
+
+ <div class="form-group">
+          <label for="c-cases">Daily Cases</label>
+          <input type="number" id="c-cases" class="form-control" placeholder="e.g 12" min="0">
+          <span class="field-error" id="c-err-cases">Please a valid daily case count.</span>
+        </div>
+ 
+  <div style="display:flex; justify-content:flex-end; margin-top:0.5rem;">
+    <button class="btn btn-primary" id="c-submit-btn" type="button">
+      Save Entry →
+    </button>
+  </div>
+</div>
+
+  <div class="card" id="prediction-card">
+    <h3 style="font-size:0.8rem; font-weight: 800; text-transform:uppercase; 
+               letter-spacing:1px; color:var(--color-primary-light); 
+               margin-bottom:1.25rem;">
+      Outbreak Risk
+  </h3>
+
+  <!-- BADGE CONTAINER -->
+  <div style="display:flex; flex-direction:column; 
+              align-items:center; gap:1rem; padding:1rem 0;">
+
+    <!-- SVG RING -->
+    <svg width="160" height="160" style="transform: rotate(-90deg)">
+
+      <!-- CIRCLE 1: Grey track (background) -->
+      <circle
+        cx="80" cy="80" r="60"
+        fill="none"
+        stroke="#243447"
+        stroke-width="10"
+      />
+
+      <!-- CIRCLE 2: Coloured ring (your task) -->
+      <!-- Copy circle 1 but: -->
+      <!-- stroke = "var(--color-safe)" -->
+      <!-- add id="risk-ring" -->
+      <!-- add stroke-dasharray="377" -->
+      <!-- add stroke-dashoffset="377" (starts empty) -->
+      <!-- add stroke-linecap="round" (rounded ends) -->
+       <circle
+        cx="80" cy="80" r="60"
+        fill="none"
+        stroke= "var(--color-safe)"
+        id="risk-ring"
+        stroke-dasharray="377"
+        stroke-dashoffset="377"
+        stroke-linecap="round"
+        stroke-width="10"
+      />
+
+    </svg>
+
+    <!-- SCORE TEXT (sits in centre of SVG) -->
+    <!-- a separate div overlapping the SVG -->
+    <div style="margin-top:-130px; text-align:center; 
+                position:relative; z-index:1;">
+      <div id="risk-score" 
+           style="font-size:2.5rem; font-weight:700; 
+                  color:var(--color-text); line-height:1;">
+        —
+      </div>
+      <div style="font-size:0.7rem; color:var(--color-text-muted); 
+                  text-transform:uppercase; letter-spacing:1px;">
+        Risk Score
+      </div>
+    </div>
+
+    <!-- SPACER to push location text below SVG -->
+    <div style="margin-top:40px; text-align:center;">
+      <div id="risk-location" 
+           style="font-size:0.85rem; color:var(--color-text-muted);">
+        No prediction yet
+      </div>
+      <div id="risk-label" class="badge badge-safe" 
+           style="margin-top:0.5rem;">
+        —
+      </div>
+    </div>
+
+    <!-- GET PREDICTION BUTTON -->
+    <button class="btn btn-primary" id="predict-btn" 
+            type="button" style="width:100%;">
+      Get Prediction
+    </button>
+
+  </div>
+</div>
+  </div>
+
+</div>
+<div class="card">
+  <!-- heading: CASE HISTORY -->
+  <table class="data-table">
+    <thead>
+      <tr>
+        <th>Date</th>
+        <th>Location</th>
+        <th>Daily Cases</th>
+        <th>Risk Level</th>
+      </tr>
+    </thead>
+    <tbody id="cases-table-body">
+    </tbody>
+  </table>
+</div>
+</div>
+  <script src="../js/pwa.js"></script>
+  <script type="module" src="../js/cholera.js"></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "name": "ZAM-EPI-ALERT",
+  "short_name": "EpiAlert",
+  "description": "Waterborne disease forecasting system for Lusaka areas Matero, Chaisa, Chipata",
+  "start_url": "/Front-end/html/index.html",
+  "display": "standalone",
+  "background_color": "#0F1923",
+  "theme_color": "#0D6E6E",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

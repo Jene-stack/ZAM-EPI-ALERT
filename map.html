@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZAM-EPI-ALERT | Risk-Map Dashboard</title>
+  <!-- Auth protection -->
+  <script type="module" src="../js/auth.js"></script>
+  <link rel="json" href="../json/manifest.json ">
+  <meta name="theme-color" content="#0D6E6E">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+  <!-- Your stylesheet -->
+  <link rel="stylesheet" href="../css/styles.css">
+  <!-- Add to cholera.html, water.html, map.html head: -->
+<style>
+  /* Hide page until auth confirms access */
+  body { visibility: hidden; }
+</style>
+</head>
+<style>
+  .case-cards {
+    padding: 3px 3px 3px 3px;
+    
+  }
+</style>
+
+<body>
+  <div class="page-loader" id="page-loader"></div>
+  <!-- NAVIGATION BAR -->
+  <nav class="navbar">
+    <a href="index.html" class="navbar-brand">
+      <div class="logo-dot"></div>
+      <span>ZAM-<em>EPI</em>-ALERT</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="map.html">Home</a></li>
+      <li><a href="cholera.html">Cholera</a></li>
+      <li><a href="water.html">Water Data</a></li>
+      <li><a href="report.html">Report Incident</a></li>
+      <li><a href="index.html" class="active">Risk Map</a></li>
+    </ul>
+    <!-- Inside navbar, after nav-links ul -->
+    <a href="map.html" id="nav-risk-badge"
+      style="display:flex; align-items:center; gap:8px; text-decoration:none;
+          padding:0.4rem 1rem; border-radius:var(--radius);
+          border:1px solid var(--color-border); font-size:0.85rem;
+          transition: all 0.2s ease; color: var(--color-text-muted);">
+      <span id="nav-risk-score">—</span>
+      <span id="nav-risk-location" 
+        style="font-size:0.75rem; color:var(--color-text-muted);">
+        Risk
+      </span>
+    </a>
+  </nav>
+
+ <!-- DASHBOARD CARDS -->
+  <div class="page-container">
+    <div class="page-header">
+      <h1>Risk Map Dashboards</h1>
+      <p>Select which location you would like to view on the map.</p>
+    </div>
+
+
+    <div class="card" style="padding: 0; overflow: hidden; margin-bottom: 2rem;">
+      <div id="map"></div> <!-- dive for the actual map -->
+    </div>
+
+
+    <div class="stats-bar">
+      <div class="card stat-card" id="card-Matero">
+        <span class="stat-label">Matero</span>
+        <span class="stat-value" id="score-Matero">-</span>
+        <span class="stat-unit" id="level-Matero">No prediction</span>
+      </div>
+
+       <div class="card stat-card" id="card-Chipata">
+        <span class="stat-label">Chipata</span>
+        <span class="stat-value" id="score-Chipata">-</span>
+        <span class="stat-unit" id="level-Chipata">No prediction</span>
+      </div>
+
+       <div class="card stat-card" id="card-Chaisa">
+        <span class="stat-label">Chaisa</span>
+        <span class="stat-value" id="score-Chaisa">-</span>
+        <span class="stat-unit" id="level-Chaisa">No prediction</span>
+      </div>
+    </div>
+  </div>
+ 
+
+<script src="../js/pwa.js"></script>
+<script type="module" src="../js/navbar.js"></script>  
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script type="module" src="../js/map.js"></script>
+
+</body>
+</html>

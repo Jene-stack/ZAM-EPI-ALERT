@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0D6E6E">
+  <title>ZAM-EPI-ALERT | Report Incident</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/questionnaire.css">
+</head>
+<body class="bg-2">
+  <div class="page-loader" id="page-loader"></div>
+  <script type="module" src="../js/auth.js"></script>
+
+  <nav class="navbar">
+    <a href="index.html" class="navbar-brand">
+      <div class="logo-dot"></div>
+      <span>ZAM-<em>EPI</em>-ALERT</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="cholera.html">Cholera</a></li>
+      <li><a href="water.html">Water Data</a></li>
+      <li><a href="report.html" class="active">Report Incident</a></li>
+      <li><a href="map.html">Risk Map</a></li>
+    </ul>
+  </nav>
+
+  <div class="q-wrapper">
+
+    <!-- Header -->
+    <div class="q-header">
+      <h1 id="q-heading">Report an Incident</h1>
+      <p id>Help us respond faster — takes about 2 minutes.</p>
+    </div>
+
+    <!-- Progress -->
+    <div class="q-progress-bar">
+      <div class="q-progress-fill" id="progress-fill"></div>
+    </div>
+    <div class="q-progress-label" id="progress-label">Step 1 of 6</div>
+
+    <!-- Result banner -->
+    <div id="submit-banner" class="submit-banner"></div>
+
+    <!-- ===== STEP 1: LOCATION ===== -->
+    <div class="q-step active" id="step-1">
+      <div class="q-question">Where did this happen?</div>
+      <div class="q-hint">Select the area closest to the incident.</div>
+      <div class="q-choices">
+        <div class="q-choice" data-field="area" data-value="Matero">
+          <div class="choice-key">A</div>
+          <div class="choice-body">
+            <div class="choice-text">Matero</div>
+            <div class="choice-desc">Matero Township and surrounding areas</div>
+          </div>
+        </div>
+        <div class="q-choice" data-field="area" data-value="Chipata">
+          <div class="choice-key">B</div>
+          <div class="choice-body">
+            <div class="choice-text">Chipata</div>
+            <div class="choice-desc">Chipata Compound and surrounding areas</div>
+          </div>
+        </div>
+        <div class="q-choice" data-field="area" data-value="Chaisa">
+          <div class="choice-key">C</div>
+          <div class="choice-body">
+            <div class="choice-text">Chaisa</div>
+            <div class="choice-desc">Chaisa Compound and surrounding areas</div>
+          </div>
+        </div>
+        <div class="q-choice" data-field="area" data-value="Other">
+          <div class="choice-key">D</div>
+          <div class="choice-body">
+            <div class="choice-text">Other area</div>
+            <div class="choice-desc">Nearby but not listed above</div>
+          </div>
+        </div>
+      </div>
+      <div class="q-nav">
+        <span></span>
+        <button class="btn btn-primary q-next" data-step="1">Next →</button>
+      </div>
+    </div>
+
+    <!-- ===== STEP 2: INCIDENT TYPE ===== -->
+    <div class="q-step" id="step-2">
+      <div class="q-question">What type of incident is this?</div>
+      <div class="q-hint">Choose the option that best describes what you observed.</div>
+      <div class="q-choices">
+        <div class="q-choice" data-field="incidentType" data-value="Pipe Burst">
+          <div class="choice-key">A</div>
+          <div class="choice-body">
+            <div class="choice-text">Pipe Burst</div>
+            <div class="choice-desc">Water gushing from a broken pipe</div>
+          </div>
+        </div>
+        <div class="q-choice" data-field="incidentType" data-value="Sewage Leak">
+          <div class="choice-key">B</div>
+          <div class="choice-body">
+            <div class="choice-text">Sewage Leak</div>
+            <div class="choice-desc">Raw sewage or waste water on the ground</div>
+          </div>
+        </div>
+        <div class="q-choice" data-field="incidentType" data-value="Water Contamination">
+          <div class="choice-key">C</div>
+          <div class="choice-body">
+            <div class="choice-text">Water Contamination</div>
+            <div class="choice-desc">Tap water looks, smells, or tastes unusual</div>
+          </div>
+        </div>
+        <div class="q-choice" data-field="incidentType" data-value="Flooding">
+          <div class="choice-key">D</div>
+          <div class="choice-body">
+            <div class="choice-text">Flooding</div>
+            <div class="choice-desc">Roads or homes flooded with water</div>
+          </div>
+        </div>
+        <div class="q-choice" data-field="incidentType" data-value="No Water Supply">
+          <div class="choice-key">E</div>
+          <div class="choice-body">
+            <div class="choice-text">No Water Supply</div>
+            <div class="choice-desc">Taps have been completely dry for over a day</div>
+          </div>
+        </div>
+      </div>
+      <div class="q-nav">
+        <button class="q-back" data-step="2">← Back</button>
+        <button class="btn btn-primary q-next" data-step="2">Next →</button>
+      </div>
+    </div>
+
+    <!-- ===== STEP 3: SEVERITY ===== -->
+    <div class="q-step" id="step-3">
+      <div class="q-question">How serious is this right now?</div>
+      <div class="q-hint">This helps us prioritise the response team.</div>
+      <div class="q-choices">
+        <div class="q-choice" data-field="severity" data-value="Low">
+          <div class="choice-key">A</div>
+          <div class="choice-body">
+            <div class="choice-text">Minor — Not urgent</div>
+            <div class="choice-desc">Can wait a day or two, no immediate danger</div>
+          </div>
+        </div>
+        <div class="q-choice" data-field="severity" data-value="Medium">
+          <div class="choice-key">B</div>
+          <div class="choice-body">
+            <div class="choice-text">Moderate — Needs attention soon</div>
+            <div class="choice-desc">Affecting daily life, should be fixed today</div>
+          </div>
+        </div>
+        <div class="q-choice" data-field="severity" data-value="High">
+          <div class="choice-key">C</div>
+          <div class="choice-body">
+            <div class="choice-text">Critical — Immediate response needed</div>
+            <div class="choice-desc">People at risk, spreading contamination, or major flooding</div>
+          </div>
+        </div>
+      </div>
+      <div class="q-nav">
+        <button class="q-back" data-step="3">← Back</button>
+        <button class="btn btn-primary q-next" data-step="3">Next →</button>
+      </div>
+    </div>
+
+    <!-- ===== STEP 4: DESCRIPTION + GPS ===== -->
+    <div class="q-step" id="step-4">
+      <div class="q-question">Describe what you saw.</div>
+      <div class="q-hint">Include street names or landmarks to help us find it quickly.</div>
+      <div style="display:flex; flex-direction:column; gap:1.25rem;">
+        <div class="form-group" style="margin:0;">
+          <textarea id="description" class="form-control" rows="4"
+            placeholder="e.g. Burst pipe near Matero Health Post on the main road. Water flooding into the road and nearby properties..."></textarea>
+          <span class="field-error" id="err-desc">Please describe the incident (min. 20 characters).</span>
+        </div>
+        <div class="form-group" style="margin:0;">
+          <label style="font-size:0.85rem; color:var(--color-nav-hover); margin-bottom:0.4rem; display:block;">
+            GPS Location <span style="color:var(--color-primary-light); font-size:0.75rem;">(optional but helpful)</span>
+          </label>
+          <div class="gps-row">
+            <input type="text" id="gps-coords" class="form-control"
+                   placeholder="Tap to auto-detect your location →" readonly>
+            <button class="btn btn-primary" id="gps-btn" type="button">📍 Detect</button>
+          </div>
+          <span class="gps-status" id="gps-status"></span>
+        </div>
+      </div>
+      <div class="q-nav">
+        <button class="q-back" data-step="4">← Back</button>
+        <button class="btn btn-primary q-next" data-step="4">Next →</button>
+      </div>
+    </div>
+
+    <!-- ===== STEP 5: REPORTER INFO ===== -->
+    <div class="q-step" id="step-5">
+      <div class="q-question">Who are you?</div>
+      <div class="q-hint">Your details help us follow up and verify the report.</div>
+      <div style="display:flex; flex-direction:column; gap:1.25rem;">
+        <div class="form-group" style="margin:0;">
+          <label for="full-name">Full Name *</label>
+          <input type="text" id="full-name" class="form-control" placeholder="e.g. John Banda">
+          <span class="field-error" id="err-name">Please enter your full name.</span>
+        </div>
+        <div class="form-group" style="margin:0;">
+          <label for="phone">Phone Number *</label>
+          <input type="tel" id="phone" class="form-control" placeholder="e.g. 0977123456">
+          <span class="field-error" id="err-phone">Enter a valid 10-digit Zambian number.</span>
+        </div>
+        <div class="form-group" style="margin:0;">
+          <label for="nrc">NRC Number *</label>
+          <input type="text" id="nrc" class="form-control" placeholder="e.g. 123456/78/1">
+          <span class="field-error" id="err-nrc">Please enter a valid NRC number.</span>
+        </div>
+      </div>
+      <div class="q-nav">
+        <button class="q-back" data-step="5">← Back</button>
+        <button class="btn btn-primary q-next" data-step="5">Review →</button>
+      </div>
+    </div>
+
+    <!-- ===== STEP 6: REVIEW + SUBMIT ===== -->
+    <div class="q-step" id="step-6">
+      <div class="q-question">Review your report</div>
+      <div class="q-hint">Check everything looks correct before submitting.</div>
+
+      <div class="card" style="margin-bottom:1.5rem;">
+        <div class="q-review-row">
+          <span class="q-review-label">Location</span>
+          <span class="q-review-value" id="review-area">—</span>
+        </div>
+        <div class="q-review-row">
+          <span class="q-review-label">Incident Type</span>
+          <span class="q-review-value" id="review-type">—</span>
+        </div>
+        <div class="q-review-row">
+          <span class="q-review-label">Severity</span>
+          <span class="q-review-value" id="review-severity">—</span>
+        </div>
+        <div class="q-review-row">
+          <span class="q-review-label">Description</span>
+          <span class="q-review-value" id="review-desc" style="font-size:0.85rem;">—</span>
+        </div>
+        <div class="q-review-row">
+          <span class="q-review-label">GPS</span>
+          <span class="q-review-value" id="review-gps">Not captured</span>
+        </div>
+        <div class="q-review-row">
+          <span class="q-review-label">Name</span>
+          <span class="q-review-value" id="review-name">—</span>
+        </div>
+        <div class="q-review-row" style="border-bottom:none;">
+          <span class="q-review-label">Phone</span>
+          <span class="q-review-value" id="review-phone">—</span>
+        </div>
+      </div>
+
+      <div class="q-nav">
+        <button class="q-back" data-step="6">← Edit</button>
+        <button class="btn btn-primary" id="submit-btn" type="button">
+          Submit Report ✓
+        </button>
+      </div>
+    </div>
+
+  </div><!-- end q-wrapper -->
+
+  <script src="../js/pwa.js"></script>
+  <script type="module" src="../js/report.js"></script>
+</body>
+</html>

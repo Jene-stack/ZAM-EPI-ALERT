@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="json" href="../json/manifest.json">
+  <meta name="theme-color" content="#0D6E6E">
+  <title>ZAM-EPI-ALERT | Water Data Dashboard</title>
+  <!-- Auth protection -->
+  <script type="module" src="../js/auth.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" 
+        rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+  <style>
+   /* Hide page until auth confirms access */
+   body { visibility: hidden; }
+  </style>
+</head>
+<body>
+  <div class="page-loader" id="page-loader"></div>
+  <nav class="navbar">
+    <a href="index.html" class="navbar-brand">
+      <div class="logo-dot"></div>
+      <span>ZAM-<em>EPI</em>-ALERT</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="cholera.html">Cholera</a></li>
+      <li><a href="water.html" class="active">Water Data</a></li>
+      <li><a href="report.html">Report Incident</a></li>
+      <li><a href="map.html">Risk Map</a></li>
+    </ul>
+    <!-- Inside navbar, after nav-links ul -->
+    <a href="map.html" id="nav-risk-badge"
+       style="display:flex; align-items:center; gap:8px; text-decoration:none;
+          padding:0.4rem 1rem; border-radius:var(--radius);
+          border:1px solid var(--color-border); font-size:0.85rem;
+          transition: all 0.2s ease; color: var(--color-text-muted);">
+      <span id="nav-risk-score">—</span>
+      <span id="nav-risk-location" 
+        style="font-size:0.75rem; color:var(--color-text-muted);">
+        Risk
+       </span>
+    </a>
+
+  </nav>
+
+  <div class="page-container">
+
+<div class="page-header"
+     style="display:flex; justify-content:space-between; align-items:center;">
+  <div>
+    <h1>Water Quality Dashboard</h1>
+    <p>Log daily utility readings and monitor trends across locations</p>
+  </div>
+
+  <!-- RISK BADGE — click to go to map -->
+  <div onclick="window.location.href='map.html'"
+       title="Click to view Risk Map"
+       style="display:flex; flex-direction:column; align-items:center; gap:0.25rem;">
+
+    <!-- SVG ring — 100x100, centered -->
+    <div class="water-badge-wrap">
+      <svg viewBox="0 0 100 100" style="transform: rotate(-90deg);">
+        <!-- Grey track -->
+        <circle cx="50" cy="50" r="38" fill="none"
+                stroke="#243447" stroke-width="8"/>
+        <!-- Coloured ring -->
+        <circle id="water-risk-ring"
+                cx="50" cy="50" r="38" fill="none"
+                stroke="#27AE60" stroke-width="8"
+                stroke-dasharray="239"
+                stroke-dashoffset="239"
+                stroke-linecap="round"
+                style="transition: stroke-dashoffset 1.5s ease, stroke 0.5s ease;"/>
+      </svg>
+
+      <!-- Score text — centered inside ring -->
+      <div class="water-badge-center">
+        <span id="water-risk-score"
+              class="water-badge-score">—</span>
+      </div>
+    </div>
+
+    <!-- Label below ring -->
+    <div class="water-badge-label">
+      <span class="risk-word">RISK</span>
+      <span class="score-word"> SCORE</span>
+    </div>
+
+  </div>
+</div>
+
+
+    <!-- LIVE STATS BAR -->
+    <div class="stats-bar">
+      <div class="stat-card">
+        <span class="stat-label">Today's Rainfall</span>
+        <span class="stat-value" id="stat-rainfall">—</span>
+        <span class="stat-unit">mm (Lusaka)</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">Last Chlorine</span>
+        <span class="stat-value" id="stat-chlorine">—</span>
+        <span class="stat-unit">mg/L</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">Last Production</span>
+        <span class="stat-value" id="stat-production">—</span>
+        <span class="stat-unit">m³</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">Last Pumping</span>
+        <span class="stat-value" id="stat-pumping">—</span>
+        <span class="stat-unit">hours</span>
+      </div>
+    </div>
+
+    <!-- DATA ENTRY FORM -->
+    <div class="card" style="margin-bottom: 2rem;">
+      <h3 style="font-size:0.8rem; font-weight: 800; text-transform:uppercase; letter-spacing:1px;
+                 color:var(--color-primary-light); margin-bottom:1.25rem;">
+        Log New Reading
+      </h3>
+
+      <div id="water-banner" class="submit-banner"></div>
+
+      <div class="form-grid">
+
+        <div class="form-group">
+          <label for="w-location">Location *</label>
+          <select id="w-location" class="form-control">
+            <option value="">— Select location —</option>
+            <option value="Matero">Matero</option>
+            <option value="Chipata">Chipata</option>
+            <option value="Chaisa">Chaisa</option>
+          </select>
+          <span class="field-error" id="w-err-location">
+            Please select a location.
+          </span>
+        </div>
+        <div class="form-group">
+          <label for="w-date">Date *</label>
+          <input type="date" id="w-date" class="form-control">
+          <span class="field-error" id="w-err-date">Please select a date.</span>
+        </div>
+        <div class="form-group">
+          <label for="w-chlorine">Chlorine Level (mg/L) *</label>
+          <input type="number" id="w-chlorine" class="form-control"
+                 placeholder="e.g. 0.7" min="0" max="5" step="0.01">
+          <span class="field-error" id="w-err-chlorine">
+            Enter a value between 0 and 5.
+          </span>
+        </div>
+
+        <div class="form-group">
+          <label for="w-pumping">Pumping Hours *</label>
+          <input type="number" id="w-pumping" class="form-control"
+                 placeholder="e.g. 18" min="0" max="24" step="0.5">
+          <span class="field-error" id="w-err-pumping">
+            Enter hours between 0 and 24.
+          </span>
+        </div>
+
+        <div class="form-group">
+          <label for="w-production">Production Volume (m³) *</label>
+          <input type="number" id="w-production" class="form-control"
+                 placeholder="e.g. 2500" min="0">
+          <span class="field-error" id="w-err-production">
+            Enter a production volume.
+          </span>
+        </div>
+
+        <!-- Rainfall: auto-filled but editable -->
+        <div class="form-group">
+          <label for="w-rainfall">
+            Rainfall (mm)
+            <span style="color:var(--color-primary-light); 
+                         font-size:0.75rem; margin-left:4px;">
+              auto-filled
+            </span>
+          </label>
+          <input type="number" id="w-rainfall" class="form-control"
+                 placeholder="Fetching..." min="0" step="0.1">
+          <span class="field-error" id="w-err-rainfall">
+            Enter a rainfall value (0 if dry).
+          </span>
+        </div>
+
+      </div>
+
+      <div style="display:flex; justify-content:flex-end;">
+        <button class="btn btn-primary" id="w-submit-btn" type="button">
+          Save Reading →
+        </button>
+      </div>
+    </div>
+
+    <!-- HISTORICAL CHART -->
+    <div class="card" style="margin-bottom: 2rem;">
+      <div style="display:flex; justify-content:space-between; 
+                  align-items:center; margin-bottom:1rem;">
+        <h3 style="font-size:0.8rem; text-transform:uppercase; 
+                   letter-spacing:1px; color:var(--color-primary-light);">
+          Historical Trends
+        </h3>
+        <!-- In water.html, change the select default to match your data: -->
+<select id="chart-location" class="form-control" ...>
+  <option value="Chaisa">Chaisa</option>  <!-- put most data-heavy first -->
+  <option value="Matero">Matero</option>
+  <option value="Chipata">Chipata</option>
+</select>
+      </div>
+      <div class="chart-container">
+        <canvas id="water-chart"></canvas>
+      </div>
+    </div>
+
+    <!-- RECENT ENTRIES TABLE -->
+    <div class="card">
+      <h3 style="font-size:0.8rem; text-transform:uppercase; letter-spacing:1px;
+                 color:var(--color-primary-light); margin-bottom:1rem;">
+        Recent Entries
+      </h3>
+      <div style="overflow-x:auto;">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Location</th>
+              <th>Chlorine</th>
+              <th>Pumping Hrs</th>
+              <th>Production m³</th>
+              <th>Rainfall mm</th>
+            </tr>
+          </thead>
+          <tbody id="water-table-body">
+            <tr>
+              <td colspan="6" style="color:var(--color-text-muted); 
+                                     text-align:center;">
+                Loading entries...
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="../js/pwa.js"></script>
+  <script type="module" src="../js/navbar.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script type="module" src="../js/water.js"></script>
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZAM-EPI-ALERT | Login</title>
+  <!-- Authentication -->
+  <script type="module" src="../js/auth.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" 
+        rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+  
+  <style>
+    .login-wrapper {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+    }
+    .login-card {
+      background: var(--color-card);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius);
+      padding: 2.5rem;
+      width: 100%;
+      max-width: 420px;
+      box-shadow: var(--shadow);
+    }
+    .login-logo {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+    .login-logo .dot {
+      width: 14px; height: 14px;
+      background: var(--color-primary);
+      border-radius: 50%;
+      display: inline-block;
+      margin-right: 8px;
+      animation: pulse 2s infinite;
+    }
+    .login-logo span {
+      font-size: 1.3rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+    .login-logo em {
+      color: var(--color-primary-light);
+      font-style: normal;
+    }
+    .login-subtitle {
+      text-align: center;
+      color: var(--color-text-muted);
+      font-size: 0.9rem;
+      margin-bottom: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <!-- login.html body tag: -->
+  <body style="visibility: visible;">
+  <div class="login-wrapper">
+    <div class="login-card">
+
+      <div class="login-logo">
+        <span class="dot"></span>
+        <span>ZAM-<em>EPI</em>-ALERT</span>
+      </div>
+
+      <p class="login-subtitle">
+        Sign in to access your dashboard
+      </p>
+
+      <div id="login-banner" class="submit-banner"></div>
+
+      <div class="form-group">
+        <label for="login-email">Email Address</label>
+        <input type="email" id="login-email" class="form-control" 
+               placeholder="e.g. officer@moh.gov.zm">
+      </div>
+
+      <div class="form-group">
+        <label for="login-password">Password</label>
+        <input type="password" id="login-password" class="form-control" 
+               placeholder="Enter your password">
+      </div>
+
+      <button class="btn btn-primary" id="login-btn" 
+              type="button" style="width:100%; margin-top:0.5rem;">
+        Sign In →
+      </button>
+
+      <p style="text-align:center; font-size:0.75rem; 
+                color:var(--color-text-muted); margin-top:1.5rem;">
+        Contact your administrator for access
+      </p>
+
+    </div>
+  </div>
+
+</body>
+</html>

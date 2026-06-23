@@ -1,0 +1,1038 @@
+Date,Location,Management,Source_Type,Chlorine_mgL,pH,Turbidity_NTU,Faecal_Coliforms,Remarks,Pumping_Hours,Production_Volume_m3,System State,Rainfall_mm,Daily_Cases
+1/6/2018,Matero,LWSSC,Reservoir,0.3,,,,Normal,16,3933,1,57.96,13
+1/7/2018,Matero,LWSSC,Reservoir,0.7,,,,Normal,16,3933,1,19.35,14
+1/11/2018,Matero,LWSSC,Reservoir,0.4,,,,Normal,16,3933,1,16.62,20
+1/14/2018,Matero,LWSSC,Reservoir,0.4,,,,Normal,16,3933,1,44.64,17
+1/17/2018,Matero,LWSSC,Reservoir,0.2,,,,Normal,16,3933,1,0,27
+3/28/2018,Matero,LWSSC,Reservoir,0.3,7.48,3.28,0,Normal,16,3933,1,26.72,5
+2/13/2020,Matero,LWSSC,Reservoir,0.0 ,,,,Normal,16,3933,1,5.96,7
+3/27/2020,Matero,LWSSC,Reservoir,0.6,7.83,2.94,0,Normal,16,3933,1,0,2
+4/10/2020,Matero,LWSSC,Reservoir,0.0 ,7.6,3.82,0,Normal,16,3933,1,0,1
+6/7/2020,Matero,LWSSC,Reservoir,0.1,7.56,3.46,0,Normal,16,3933,1,0,0
+3/23/2021,Matero,LWSSC,Reservoir,0.0 ,,,0,Normal,16,3933,1,13.15,2
+2/14/2023,Matero,LWSSC,Reservoir,0.2,,,0,Normal,16,3933,1,11.9,0
+2/15/2023,Matero,LWSSC,Reservoir,0.7,7.19,3.43,0,Normal,16,3933,1,0,0
+2/21/2023,Matero,LWSSC,Reservoir,0.3,6.9,0.46,0,Normal,16,3933,1,6.3,0
+2/22/2023,Matero,LWSSC,Reservoir,0.2,6.66,0.73,0,Normal,16,3933,1,8.8,0 
+4/11/2023,Matero,LWSSC,Reservoir,0.0 ,7.2,0.81,0,No Chlorine,0,0,0,0,12
+6/1/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,3
+6/2/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,1
+6/3/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,11
+6/4/2023,Chaisa,Water Trust,Tank,0.7,,,,Normal,18,64856,1,0,9
+6/5/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,20
+6/6/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,18
+6/7/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,25
+6/7/2023,Chaisa,Water Trust,Tap_Stand,1.0 ,,,,Normal,18,64856,1,0,0
+6/8/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+6/8/2023,Matero,LWSSC,Reservoir,0.7,6.96,0.78,0,Normal,16,3933,1,0,0
+6/9/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+6/10/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+6/11/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+6/12/2023,Chaisa,Water Trust,Tap_Stand,0.8,,,,Normal,18,64856,1,0,0
+6/13/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,0
+6/14/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,0
+6/15/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+6/16/2023,Chaisa,Water Trust,Tap_Stand,1.0 ,,,,Normal,18,64856,1,0,0
+6/17/2023,Chaisa,Water Trust,Tap_Stand,1.0 ,,,,Normal,18,64856,1,0,0
+6/17/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+6/18/2023,Chaisa,Water Trust,Tap_Stand,0.0 ,,,,Normal,18,64856,1,0,0
+6/19/2023,Chaisa,Water Trust,Tank,0.0 ,,,,Normal,18,64856,1,0,0
+6/20/2023,Chaisa,Water Trust,Tap_Stand,0.8,,,,Normal,18,64856,1,0,0
+6/21/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,0
+6/22/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,0
+6/23/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,8
+6/24/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,12
+6/25/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,0
+6/26/2023,Chaisa,Water Trust,Tap_Stand,0.7,,,,Normal,18,64856,1,0,0
+6/27/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,0
+6/28/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,0
+6/29/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,0
+6/29/2023,Matero,LWSSC,Reservoir,0.0 ,7.21,0.55,0,Normal,16,3933,1,0,0
+6/30/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,0
+7/1/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,62363,1,0,0
+7/2/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,62363,1,0,0
+7/3/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,62363,1,0,2
+7/4/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,62363,1,0,0
+7/5/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,62363,1,0,0
+7/5/2023,Matero,LWSSC,Reservoir,0.3,6.92,0.72,0,Normal,16,3933,1,0,0
+7/6/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,62363,1,0,0
+7/7/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,62363,1,0,0
+7/8/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,62363,1,0,0
+7/9/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,62363,1,0,0
+7/10/2023,Chaisa,Water Trust,Tap_Stand,0.8,,,,Normal,18,62363,1,0,1
+7/11/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,62363,1,0,1
+7/12/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,62363,1,0,0
+7/12/2023,Matero,LWSSC,Reservoir,0.2,7.1,0.88,0,Normal,16,3933,1,0,0
+7/13/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,62363,1,0,0
+7/14/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,62363,1,0,0
+7/15/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,62363,1,0,0
+7/16/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,62363,1,0,4
+7/17/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,62363,1,0,10
+7/18/2023,Chaisa,Water Trust,Tap_Stand,0.8,,,,Normal,18,62363,1,0,4
+7/19/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,62363,1,0,2
+7/20/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,62363,1,0,0
+7/21/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,62363,1,0,0
+7/22/2023,Chaisa,Water Trust,Tap_Stand,0.8,,,,Normal,18,62363,1,0,0
+7/23/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,62363,1,0,0
+7/24/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,62363,1,0,0
+7/25/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,62363,1,0,0
+7/26/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,62363,1,0,0
+7/27/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,62363,1,0,0
+7/28/2023,Chaisa,Water Trust,Tap_Stand,0.7,,,,Normal,18,62363,1,0,0
+7/29/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,62363,1,0,0
+7/30/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,62363,1,0,0
+7/31/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,62363,1,0,0
+8/1/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64158,1,0,0
+8/2/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64158,1,0,0
+8/3/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64158,1,0,1
+8/4/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64158,1,0,0
+8/5/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64158,1,0,0
+8/6/2023,Chaisa,Water Trust,Tap_Stand,0.8,,,,Normal,18,64158,1,0,0
+8/7/2023,Chaisa,Water Trust,Tap_Stand,0.8,,,,Normal,18,64158,1,0,0
+8/8/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64158,1,0,0
+8/9/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64158,1,0,0
+8/10/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64158,1,0,0
+8/11/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64158,1,0,0
+8/12/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64158,1,0,0
+8/13/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64158,1,0,0
+8/14/2023,Chaisa,Water Trust,Tap_Stand,0.8,,,,Normal,18,64158,1,0,0
+8/15/2023,Chaisa,Water Trust,Tap_Stand,0.8,,,,Normal,18,64158,1,0,0
+10/1/2023,Chaisa,Water Trust,Tap_Stand,0.8,,,,Normal,18,64856,1,0,0
+10/2/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,0
+10/3/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,0
+10/4/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,1.33,0
+10/5/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,0
+10/6/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,1
+10/7/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,0
+10/8/2023,Chaisa,Water Trust,Tap_Stand,0.8,,,,Normal,18,64856,1,0,0
+10/9/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,0
+10/10/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,0
+10/11/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,0
+10/12/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,0
+10/13/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,0
+10/14/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,0
+10/15/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,0
+10/16/2023,Chaisa,Water Trust,Tap_Stand,0.7,,,,Normal,18,64856,1,0,0
+10/17/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,0
+10/18/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0.4,0
+10/19/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,0
+10/20/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,0
+10/21/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,0
+10/22/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,0
+10/23/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+10/24/2023,Chaisa,Water Trust,Tap_Stand,1.0 ,,,,Normal,18,64856,1,0,0
+10/25/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+10/26/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+10/27/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,2
+10/28/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,4.54,1
+10/29/2023,Chaisa,Water Trust,Tap_Stand,0.7,,,,Normal,18,64856,1,0,2
+10/30/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0.9,3
+10/31/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,2.88,3
+11/1/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,4
+11/2/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,4
+11/3/2023,Chaisa,Water Trust,Tap_Stand,0.6,,,,Normal,18,64856,1,0,6
+11/4/2023,Chaisa,Water Trust,Tap_Stand,0.8,,,,Normal,18,64856,1,28.24,4
+11/5/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,2
+11/6/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+11/7/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,5.86,7
+11/8/2023,Chaisa,Water Trust,Tap_Stand,1.0 ,,,,Normal,18,64856,1,0,5
+11/8/2023,Matero,LWSSC,Reservoir,0.4,7.44,0.78,0,Normal,16,3933,1,0,7
+11/9/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,7
+11/10/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,7
+11/11/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,5
+11/11/2023,Chaisa,Water Trust,Tap_Stand,0.8,,,,Normal,18,64856,1,0,4
+11/12/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,2.79,2
+11/13/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,3
+11/14/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,2
+11/15/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,1
+11/16/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,5
+11/17/2023,Chaisa,Water Trust,Tap_Stand,0.3,,,,Normal,18,64856,1,4.77,4
+11/18/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,2.53,4
+11/19/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,3.96,5
+11/20/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,6
+11/21/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,4
+11/22/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,9
+11/23/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,49.85,5
+11/24/2023,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,7
+11/25/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,6
+11/26/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,2
+11/27/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,44.72,10
+11/28/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,3.32,3
+11/29/2023,Chaisa,Water Trust,Tap_Stand,1.0 ,,,,Normal,18,64856,1,0,7
+11/30/2023,Chaisa,Water Trust,Tap_Stand,0.6,,,,Normal,18,64856,1,0,4
+12/1/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,10.51,12
+12/2/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,12.9,6
+12/3/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,50.66,7
+12/4/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,43.25,4
+12/5/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,12
+12/6/2023,Chaisa,Water Trust,Tap_Stand,1.0 ,,,,Normal,18,64856,1,0,7
+12/7/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,11.45,8
+12/8/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,29.72,13
+12/9/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,12
+12/10/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,7
+12/11/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,55.67,5
+12/12/2023,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,13.2,9
+1/1/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,12
+1/2/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,8.29,17
+1/3/2024,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,17
+1/4/2024,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,14.95,34
+1/5/2024,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,7.18,18
+1/6/2024,Chaisa,Water Trust,Tap_Stand,1.0 ,,,,Normal,18,64856,1,20.9,18
+1/7/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,16.27,12
+1/9/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,42.83,23
+1/10/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,10.61,30
+1/11/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,7.83,29
+1/12/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,19.16,24
+1/12/2024,Matero,LWSSC,Reservoir,1.0 ,7.22,1,0,Normal,16,3933,1,19.16,22
+1/13/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,30
+1/14/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,10.18,22
+1/14/2024,Matero,LWSSC,Reservoir,0.4 ,,,,Normal,16,3933,1,10.18,25
+1/16/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,15.12,25
+1/17/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,16.93,28
+1/18/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,5.42,20
+1/19/2024,Chaisa,Water Trust,Household,1.0 ,,,,Normal,18,64856,1,11.07,21
+1/20/2024,Chaisa,Water Trust,Household,1.0 ,,,,Normal,18,64856,1,21.91,27
+1/21/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,33.75,23
+1/22/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,23.71,30
+1/23/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,7.98,30
+1/24/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,3.85,28
+1/25/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,44.6,29
+1/26/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,57.55,32
+1/27/2024,Chaisa,Water Trust,Tap_Stand,1.0 ,,,,Normal,18,64856,1,15.31,33
+1/28/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,15.84,22
+1/29/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,2.13,20
+1/30/2024,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,41.05,24
+2/1/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,7.43,30
+2/2/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,14.42,31
+2/3/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,18
+2/4/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,15
+2/5/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,26.24,29
+2/6/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,14
+2/7/2024,Chaisa,Water Trust,Tap_Stand,1.0 ,,,,Normal,18,64856,1,15.89,17
+2/8/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,9.84,14
+2/9/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,13.91,16
+2/10/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,22.65,10
+2/11/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,9
+2/12/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,9
+2/13/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,9
+2/14/2024,Chaisa,Water Trust,Household,0.0 ,,,,Normal,18,64856,1,0,12
+2/15/2024,Chaisa,Water Trust,Household,0.0 ,,,,Normal,18,64856,1,35.01,11
+2/16/2024,Chaisa,Water Trust,Household,0.0 ,,,,Normal,18,64856,1,0,16
+2/20/2024,Chaisa,Water Trust,Household,0.0 ,,,,Normal,18,64856,1,0,7
+2/21/2024,Chaisa,Water Trust,Household,1.0 ,,,,Normal,18,64856,1,0,6
+2/21/2024,Matero,LWSSC,Reservoir,0.6,,,,Normal,16,3933,1,0,15
+2/24/2024,Chaisa,Water Trust,Household,1.0 ,,,,Normal,18,64856,1,17.47,22
+2/25/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,17
+2/26/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,11
+2/27/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,50.36,6
+2/28/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,6
+3/1/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,9.96,4
+3/2/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,6
+3/5/2024,Matero,LWSSC,Reservoir,0.4,,,,Normal,16,3933,1,0,4
+3/6/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,10
+3/7/2024,Chaisa,Water Trust,Tap_Stand,1.0 ,,,,Normal,18,64856,1,54,7
+3/11/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,7
+3/15/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,11.1,6
+3/16/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,7
+3/16/2024,Matero,LWSSC,Reservoir,1.38,,,,Normal,16,3933,1,0,4
+3/17/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,7.96,2
+3/20/2024,Chaisa,Water Trust,Household,0.7,,,,Normal,18,64856,1,3.88,5
+3/25/2024,Chaisa,Water Trust,Household,0.7,,,,Normal,18,64856,1,0,5
+3/26/2024,Chaisa,Water Trust,Household,0.7,,,,Normal,18,64856,1,0,7
+3/27/2024,Chaisa,Water Trust,Tank,0.6,,,,Normal,18,64856,1,21.71,1
+3/29/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,1.14,4
+3/30/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,3.61,4
+4/1/2024,Chaisa,Water Trust,Tap_Stand,1.0 ,,,,Normal,18,64856,1,0,6
+4/2/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,5
+4/3/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,7
+4/6/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,6
+4/8/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+4/10/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,1.05,0
+4/11/2024,Chaisa,Water Trust,Household,0.7,,,,Normal,18,64856,1,0,0
+4/12/2024,Chaisa,Water Trust,Tank,0.7,,,,Normal,18,64856,1,0,0
+4/17/2024,Chaisa,Water Trust,Household,0.7,,,,Normal,18,64856,1,0,0
+4/18/2024,Chaisa,Water Trust,Household,0.6,,,,Normal,18,64856,1,0,1
+4/19/2024,Chaisa,Water Trust,Household,0.5,,,,Normal,18,64856,1,0,1
+4/20/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,3.43,0
+4/21/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+4/22/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+4/23/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+4/24/2024,Chaisa,Water Trust,Tap_Stand,0.8,,,,Normal,18,64856,1,0,1
+4/25/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+4/26/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+4/27/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+4/28/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+4/29/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+4/30/2024,Chaisa,Water Trust,Household,1.0 ,,,,Normal,18,64856,1,0,0
+5/1/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+5/2/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+5/3/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+5/4/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+5/5/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,2
+5/6/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+5/7/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+5/8/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+5/9/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+5/10/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+5/10/2024,Matero,LWSSC,Reservoir,0.8,7.46,1.14,0,Normal,16,3933,1,0,0
+5/11/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+5/12/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+5/13/2024,Chaisa,Water Trust,Household,1.0 ,,,,Normal,18,64856,1,0,0
+5/14/2024,Chaisa,Water Trust,Household,1.0 ,,,,Normal,18,64856,1,0,1
+5/15/2024,Chaisa,Water Trust,Household,1.0 ,,,,Normal,18,64856,1,0,0
+5/16/2024,Chaisa,Water Trust,Household,1.0 ,,,,Normal,18,64856,1,0,0
+5/17/2024,Chaisa,Water Trust,Tap_Stand,1.0 ,,,,Normal,18,64856,1,0,0
+5/18/2024,Chaisa,Water Trust,Household,1.0 ,,,,Normal,18,64856,1,0,0
+5/19/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+5/20/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+5/21/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+5/22/2024,Chaisa,Water Trust,Tap_Stand,1.0 ,,,,Normal,18,64856,1,0,0
+5/23/2024,Chaisa,Water Trust,Tap_Stand,1.0 ,,,,Normal,18,64856,1,0,0
+5/23/2024,Matero,LWSSC,Reservoir,0.8,,,0,Normal,16,3933,1,0,0
+5/24/2024,Chaisa,Water Trust,Tap_Stand,1.0 ,,,,Normal,18,64856,1,0,0
+5/25/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+5/26/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,1
+5/27/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+5/28/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+5/28/2024,Matero,LWSSC,Reservoir,1.2,,,,Normal,16,3933,1,0,2
+5/29/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+5/30/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+5/31/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+6/5/2024,Matero,LWSSC,Reservoir,0.8,,,0,Normal,16,3933,1,0,0
+6/6/2024,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,0
+6/7/2024,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,0
+6/8/2024,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,0
+6/9/2024,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,0
+6/10/2024,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,0
+6/11/2024,Chaisa,Water Trust,Tap_Stand,1.0 ,,,,Normal,18,64856,1,0,0
+6/12/2024,Chaisa,Water Trust,Household,0.8,,,,Normal,18,64856,1,0,0
+6/12/2024,Matero,LWSSC,Reservoir,1.2,7.73,0.83,0,Normal,16,3933,1,0,0
+6/13/2024,Chaisa,Water Trust,Household,0.8,,,,Normal,18,64856,1,0,0
+6/14/2024,Chaisa,Water Trust,Household,1.0 ,,,,Normal,18,64856,1,0,0
+6/14/2024,Matero,LWSSC,Reservoir,0.6,7.68,1.62,0,Normal,16,3933,1,0,0
+6/15/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+6/16/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+6/17/2024,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,0
+6/18/2024,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,0
+6/18/2024,Matero,LWSSC,Reservoir,1.2,7.63,0.71,0,Normal,16,3933,1,0,0
+6/19/2024,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,0
+6/20/2024,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,0
+6/21/2024,Chaisa,Water Trust,Tap_Stand,1.0 ,,,,Normal,18,64856,1,0,0
+6/22/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+6/23/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+6/24/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+6/25/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+6/26/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+6/27/2024,Chaisa,Water Trust,Household,0.8,,,,Normal,18,64856,1,0,0
+6/27/2024,Matero,LWSSC,Reservoir,1.0 ,7.7,0.56,0,Normal,16,3933,1,0,0
+6/28/2024,Chaisa,Water Trust,Household,0.8,,,,Normal,18,64856,1,0,0
+6/29/2024,Chaisa,Water Trust,Household,0.8,,,,Normal,18,64856,1,0,0
+6/30/2024,Chaisa,Water Trust,Household,0.8,,,,Normal,18,64856,1,0,1
+6/30/2024,Matero,LWSSC,Reservoir,0.8,,,0,Normal,16,3933,1,0,0
+7/1/2024,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,62363,1,0,0
+7/2/2024,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,62363,1,0,0
+7/3/2024,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,62363,1,0,0
+7/4/2024,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,62363,1,0,0
+7/5/2024,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,62363,1,0,0
+7/6/2024,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,62363,1,0,0
+7/7/2024,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,62363,1,0,0
+7/8/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,62363,1,0,0
+7/9/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,62363,1,0,0
+7/10/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,62363,1,0,0
+7/10/2024,Matero,LWSSC,Reservoir,1.2,7.76,0.95,0,Normal,16,3933,1,0,0
+7/11/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,62363,1,0,0
+7/12/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,62363,1,0,0
+7/13/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,62363,1,0,0
+7/14/2024,Chaisa,Water Trust,Household,1.0 ,,,,Normal,18,62363,1,0,0
+7/15/2024,Chaisa,Water Trust,Household,0.7,,,,Normal,18,62363,1,0,0
+7/16/2024,Chaisa,Water Trust,Household,0.6,,,,Normal,18,62363,1,0,1
+7/17/2024,Chaisa,Water Trust,Household,0.7,,,,Normal,18,62363,1,0,0
+7/18/2024,Chaisa,Water Trust,Tap_Stand,0.6,,,,Normal,18,62363,1,0,0
+7/19/2024,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,62363,1,0,0
+7/19/2024,Matero,LWSSC,Reservoir,1.0 ,7.69,0.81,0,Normal,16,3933,1,0,0
+7/20/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,62363,1,0,0
+7/21/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,62363,1,0,0
+7/22/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,62363,1,0,1
+7/23/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,62363,1,0,0
+7/24/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,62363,1,0,0
+7/25/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,62363,1,0,0
+7/26/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,62363,1,0,0
+7/27/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,62363,1,0,0
+7/28/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,62363,1,0,0
+7/29/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,62363,1,0,0
+7/30/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,62363,1,0,0
+8/1/2024,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64158,1,0,0
+8/5/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64158,1,0,0
+8/8/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64158,1,0,0
+8/8/2024,Matero,LWSSC,Reservoir,1.2,7.69,0.94,0,Normal,16,3933,1,0,0
+8/14/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64158,1,0,0
+8/14/2024,Matero,LWSSC,Reservoir,0.6,7.71,1.12,0,Normal,16,3933,1,0,0
+8/16/2024,Matero,LWSSC,Reservoir,1.0 ,7.85,0.86,0,Normal,16,3933,1,0,0
+8/17/2024,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64158,1,0,0
+8/20/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64158,1,0,0
+8/21/2024,Matero,LWSSC,Reservoir,1.0 ,7.86,0.91,0,Normal,16,3933,1,0,0
+8/23/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64158,1,0,0
+8/27/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64158,1,0,0
+8/30/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64158,1,0,0
+9/1/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,68048,1,0,0
+9/2/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,68048,1,0,0
+9/5/2024,Matero,LWSSC,Reservoir,0.8,,,0,Normal,16,3933,1,0,0
+9/6/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,68048,1,0,0
+9/9/2024,Chaisa,Water Trust,Household,0.5,,,,Normal,18,68048,1,0,0
+9/10/2024,Matero,LWSSC,Reservoir,1.0 ,7.35,1.18,0,Normal,16,3933,1,0,0
+9/12/2024,Chaisa,Water Trust,Household,0.6,,,,Normal,18,68048,1,0,0
+9/15/2024,Chaisa,Water Trust,Household,0.7,,,,Normal,18,68048,1,0,0
+9/17/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,68048,1,0,0
+9/18/2024,Matero,LWSSC,Reservoir,1.0 ,7.77,1.47,0,Normal,16,3933,1,0.65,0
+9/20/2024,Matero,LWSSC,Reservoir,1.0 ,7.9,1.27,0,Normal,16,3933,1,0,0
+9/21/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,68048,1,0,0
+9/22/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,68048,1,0,0
+9/23/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,68048,1,0,0
+9/24/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,68048,1,0,1
+9/24/2024,Matero,LWSSC,Reservoir,0.6,8.14,4.31,0,Normal,16,3933,1,0,0
+9/25/2024,Chaisa,Water Trust,Tap_Stand,1.0 ,,,,Normal,18,68048,1,0,0
+9/26/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,68048,1,0,0
+9/27/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,68048,1,0,0
+9/28/2024,Chaisa,Water Trust,Household,0.7,,,,Normal,18,68048,1,0,0
+9/29/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,68048,1,0,0
+9/30/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,68048,1,0,0
+10/1/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+10/2/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+10/3/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+10/4/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+10/4/2024,Matero,LWSSC,Reservoir,0.0 ,8.36,2.26,0,Normal,16,3933,1,0,0
+10/5/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+10/6/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+10/7/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+10/8/2024,Chaisa,Water Trust,Household,1.0 ,,,,Normal,18,64856,1,0,0
+10/9/2024,Chaisa,Water Trust,Household,1.0 ,,,,Normal,18,64856,1,2.56,0
+10/10/2024,Chaisa,Water Trust,Household,1.0 ,,,,Normal,18,64856,1,1.24,0
+10/10/2024,Matero,LWSSC,Reservoir,1.0 ,8.34,2.13,0,Normal,16,3933,1,1.24,0
+10/11/2024,Chaisa,Water Trust,Household,1.0 ,,,,Normal,18,64856,1,0,0
+10/12/2024,Chaisa,Water Trust,Tap_Stand,1.0 ,,,,Normal,18,64856,1,0,0
+10/13/2024,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,1
+10/14/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+10/15/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0.24,2
+10/16/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+10/17/2024,Chaisa,Water Trust,Tap_Stand,0.7,,,,Normal,18,64856,1,0,0
+10/17/2024,Matero,LWSSC,Reservoir,0.8,,,,Normal,16,3933,1,0,0
+10/18/2024,Chaisa,Water Trust,Tap_Stand,0.7,,,,Normal,18,64856,1,0,0
+10/19/2024,Chaisa,Water Trust,Tap_Stand,0.8,,,,Normal,18,64856,1,0,0
+10/20/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+10/21/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+10/22/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+10/23/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+10/24/2024,Chaisa,Water Trust,Household,0.6,,,,Normal,18,64856,1,0,0
+10/25/2024,Chaisa,Water Trust,Household,0.6,,,,Normal,18,64856,1,0,0
+10/25/2024,Matero,LWSSC,Reservoir,0.8,,,0,Normal,16,3933,1,0,0
+10/26/2024,Chaisa,Water Trust,Household,0.6,,,,Normal,18,64856,1,0,0
+10/27/2024,Chaisa,Water Trust,Household,0.6,,,,Normal,18,64856,1,0,0
+10/28/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+10/29/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+10/30/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+10/31/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+11/1/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+11/2/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+11/3/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+11/4/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+11/5/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+11/6/2024,Chaisa,Water Trust,Tap_Stand,0.7,,,,Normal,18,64856,1,3.21,0
+11/7/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+11/8/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+11/9/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+11/10/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,6.07,0
+11/11/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+11/12/2024,Chaisa,Water Trust,Household,0.6,,,,Normal,18,64856,1,54.27,1
+11/13/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,4.02,0
+11/14/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+11/14/2024,Matero,LWSSC,Reservoir,1.0 ,,,,Normal,16,3933,1,0,0
+11/16/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,59.83,0
+11/17/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,6.94,9
+11/18/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,5
+11/19/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,10.31,0
+11/20/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+11/21/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,10
+11/21/2024,Matero,LWSSC,Reservoir,1.0 ,,,,Normal,16,3933,1,0,2
+11/22/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,2.07,0
+11/23/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,1
+11/24/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+11/25/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+11/26/2024,Matero,LWSSC,Reservoir,0.8,8.05,0.75,0,Normal,16,3933,1,0,0
+11/29/2024,Matero,LWSSC,Reservoir,1.0 ,8.1,3.24,0,Normal,16,3933,1,0,0
+12/1/2024,Chaisa,Water Trust,Household,1.0 ,,,,Normal,18,64856,1,8.46,0
+12/2/2024,Chaisa,Water Trust,Household,1.0 ,,,,Normal,18,64856,1,0,0
+12/3/2024,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,25.79,0
+12/4/2024,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,0
+12/5/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,7.22,0
+12/6/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,17.38,2
+12/8/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,14.5,0
+12/9/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,1
+12/10/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,5.87,1
+12/11/2024,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,57.5,0
+12/12/2024,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,57.66,0
+12/12/2024,Matero,LWSSC,Reservoir,0.8,,,,Normal,16,3933,1,57.66,0
+12/13/2024,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,1
+12/14/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,4.91,0
+12/15/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,12
+12/16/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,9
+12/17/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,41.98,7
+12/18/2024,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,6.8,0
+12/19/2024,Chaisa,Water Trust,Household,0.7,,,,Normal,18,64856,1,0,0
+12/20/2024,Chaisa,Water Trust,Household,0.7,,,,Normal,18,64856,1,0,1
+12/21/2024,Chaisa,Water Trust,Household,0.7,,,,Normal,18,64856,1,5.56,0
+12/22/2024,Chaisa,Water Trust,Household,0.7,,,,Normal,18,64856,1,18.16,10
+12/23/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,5.27,2
+12/24/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,43.47,0
+12/25/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,20.53,0
+12/26/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,30.63,0
+12/27/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,1
+12/28/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,16.45,3
+12/29/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,39.76,2
+12/30/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,1
+12/31/2024,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,47.2,0
+1/1/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,15.12,1
+1/1/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,15.12,4
+1/2/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,6.09,1
+1/2/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,6.09,2
+1/3/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,52.48,0
+1/3/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,52.48,0
+1/4/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,3
+1/4/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,685.6,1,0,1
+1/5/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,17.32,1
+1/5/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,17.32,8
+1/6/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,25.36,13
+1/6/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,685.6,1,25.36,1
+1/6/2025,Matero,LWSSC,Reservoir,1.0 ,,,0,Normal,16,3933,1,25.36,0
+1/7/2025,Chaisa,Water Trust,Tap_Stand,0.8,,,,Normal,18,64856,1,0,2
+1/7/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,0
+1/8/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,6
+1/8/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,8
+1/9/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,12.18,1
+1/9/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,12.18,3
+1/10/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,3.62,1
+1/10/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,3.62,1
+1/10/2025,Matero,LWSSC,Reservoir,0.8,7.4,0.85,0,Normal,16,3933,1,3.62,1
+1/11/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,34.84,0
+1/11/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,685.6,1,34.84,1
+1/12/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+1/12/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,685.6,1,0,0
+1/13/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,2
+1/13/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,0,4
+1/13/2025,Matero,LWSSC,Reservoir,0.6,,,,Normal,16,3933,1,0,5
+1/14/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,39.15,4
+1/14/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,39.15,0
+1/15/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,19.19,0
+1/15/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,19.19,0
+1/16/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,26.18,2
+1/16/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,685.6,1,26.18,7
+1/17/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,6
+1/17/2025,Chipata,Water Trust,Tap_Stand,0.2,,,,Normal,24,685.6,1,0,9
+1/18/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,44.78,2
+1/18/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,44.78,1
+1/19/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,25.48,1
+1/19/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,25.48,19
+1/20/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,32.69,10
+1/20/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,32.69,8
+1/21/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,10
+1/21/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,0,7
+1/22/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+1/22/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,6
+1/23/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,11.57,3
+1/23/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,685.6,1,11.57,0
+1/23/2025,Matero,LWSSC,Reservoir,0.4,7.1,0.68,0,Normal,16,3933,1,11.57,1
+1/24/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,21.43,0
+1/24/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,685.6,1,21.43,0
+1/25/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,25.09,0
+1/25/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,685.6,1,25.09,1
+1/26/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,17.66,0
+1/26/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,17.66,0
+1/27/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,54.72,3
+1/27/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,685.6,1,54.72,1
+1/27/2025,Matero,LWSSC,Reservoir,0.5,5.9,1.33,0,Normal,16,3933,1,54.72,1
+1/28/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,34.24,0
+1/29/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,685.6,1,43.46,0
+1/29/2025,Matero,LWSSC,Reservoir,1.0 ,,,0,Normal,16,3933,1,43.46,12
+1/30/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,5.01,16
+1/31/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,28.79,8
+2/1/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,17.15,6
+2/1/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,17.15,9
+2/2/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,9.93,9
+2/2/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,685.6,1,9.93,1
+2/3/2025,Chaisa,Water Trust,Tap_Stand,0.8 ,,,,Normal,18,64856,1,31.93,5
+2/3/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,685.6,1,31.93,0
+2/4/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,26.2,1
+2/4/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,26.2,2
+2/5/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,21.45,1
+2/5/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,21.45,6
+2/6/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,8.5,4
+2/6/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,8.5,2
+2/6/2025,Matero,LWSSC,Reservoir,0.4,,,0,Normal,16,3933,1,8.5,0
+2/7/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+2/7/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,0
+2/8/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,18.01,1
+2/8/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,18.01,0
+2/9/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,21.46,2
+2/9/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,21.46,1
+2/10/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,15.2,1
+2/10/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,15.2,2
+2/11/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,21.43,4
+2/11/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,21.43,8
+2/12/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,1.21,6
+2/12/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,1.21,0
+2/13/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,51.84,1
+2/13/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,51.84,1
+2/14/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+2/14/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,0
+2/15/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,59.81,0
+2/15/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,59.81,17
+2/15/2025,Matero,LWSSC,Reservoir,0.0 ,,,,No Chlorine,0,0,0,59.81,11
+2/16/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,8.08,1
+2/16/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,685.6,1,8.08,0
+2/17/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,16
+2/17/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,10
+2/18/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,4.08,30
+2/18/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,4.08,22
+2/19/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,24.59,6
+2/19/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,24.59,0
+2/20/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+2/20/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,1
+2/21/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,7.56,1
+2/21/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,685.6,1,7.56,2
+2/21/2025,Matero,LWSSC,Reservoir,0.0 ,7.2,5.62,2,Contaminated,0,0,0,7.56,0
+2/22/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,1
+2/22/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,0
+2/23/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,32.16,2
+2/23/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,685.6,1,32.16,22
+2/24/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,30
+2/24/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,25
+2/25/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,9.55,0
+2/25/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,9.55,4
+2/26/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,1.42,3
+2/26/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,1.42,0
+2/27/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+2/27/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,0,0
+2/28/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+2/28/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,0
+2/28/2025,Matero,LWSSC,Reservoir,1.0 ,,,0,Normal,16,3933,1,0,2
+3/1/2025,Chaisa,Water Trust,Household,1.0 ,,,,Normal,18,64856,1,0,0
+3/1/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,0
+3/2/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+3/2/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,0,1
+3/3/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+3/3/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,0,0
+3/4/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+3/4/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,685.6,1,0,0
+3/5/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+3/5/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,0,1
+3/6/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,1
+3/6/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,0
+3/6/2025,Matero,LWSSC,Reservoir,0.2,,,,Normal,16,3933,1,0,0
+3/7/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+3/7/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,0,0
+3/8/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,1
+3/8/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,0,0
+3/9/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,5
+3/9/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,2
+3/10/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,16.03,0
+3/10/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,16.03,0
+3/11/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,10.83,0
+3/11/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,10.83,2
+3/11/2025,Matero,LWSSC,Reservoir,0.8,,,0,Normal,16,3933,1,10.83,3
+3/12/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,7.41,0
+3/12/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,7.41,1
+3/13/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,1
+3/13/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,2
+3/14/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0.56,3
+3/14/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,0.56,1
+3/15/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,56.71,1
+3/15/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,56.71,0
+3/16/2025,Chaisa,Water Trust,Tap_Stand,0.5,,,,Normal,18,64856,1,0,0
+3/16/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,0,0
+3/17/2025,Chaisa,Water Trust,Tank,0.7,,,,Normal,18,64856,1,0,0
+3/17/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,0,10
+3/18/2025,Chaisa,Water Trust,Tank,0.7,,,,Normal,18,64856,1,0,11
+3/18/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,5
+3/19/2025,Chaisa,Water Trust,Tank,0.7,,,,Normal,18,64856,1,0,1
+3/19/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,2
+3/20/2025,Chaisa,Water Trust,Tank,0.7,,,,Normal,18,64856,1,0,0
+3/20/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,0,0
+3/21/2025,Chaisa,Water Trust,Tank,0.7,,,,Normal,18,64856,1,0,0
+3/21/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,0
+3/22/2025,Chaisa,Water Trust,Tank,0.7,,,,Normal,18,64856,1,6.53,0
+3/22/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,685.6,1,6.53,0
+3/23/2025,Chaisa,Water Trust,Tank,0.7,,,,Normal,18,64856,1,0,0
+3/23/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,0
+3/24/2025,Chaisa,Water Trust,Tank,0.7,,,,Normal,18,64856,1,2.95,1
+3/24/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,2.95,0
+3/25/2025,Chaisa,Water Trust,Tank,0.7,,,,Normal,18,64856,1,0,0
+3/25/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,0
+3/25/2025,Matero,LWSSC,Reservoir,0.2,7.2,1.86,0,Normal,16,3933,1,0,0
+3/26/2025,Chaisa,Water Trust,Tank,0.7,,,,Normal,18,64856,1,11.24,0
+3/26/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,11.24,0
+3/27/2025,Chaisa,Water Trust,Tank,0.7,,,,Normal,18,64856,1,0,0
+3/27/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,0
+3/28/2025,Chaisa,Water Trust,Tank,0.7,,,,Normal,18,64856,1,7.58,8
+3/28/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,685.6,1,7.58,3
+3/29/2025,Chaisa,Water Trust,Tank,0.7,,,,Normal,18,64856,1,0.89,0
+3/29/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,0.89,1
+3/30/2025,Chaisa,Water Trust,Tank,0.7,,,,Normal,18,64856,1,0,1
+3/30/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,1
+3/31/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,685.6,1,0,0
+4/1/2025,Chaisa,Water Trust,Tap_Stand,0.8,,,,Normal,18,64856,1,0,0
+4/1/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,0
+4/1/2025,Matero,LWSSC,Reservoir,1.0 ,,,,Normal,16,3933,1,0,0
+4/2/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+4/2/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,0
+4/3/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+4/3/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,0
+4/4/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+4/4/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,0,0
+4/5/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+4/5/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,0
+4/6/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+4/6/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,685.6,1,0,0
+4/7/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+4/7/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,0,0
+4/7/2025,Matero,LWSSC,Reservoir,0.6,7.2,1.5,0,Normal,16,3933,1,0,0
+4/8/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+4/8/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,685.6,1,0,0
+4/9/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+4/9/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,0
+4/10/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+4/10/2025,Chipata,Water Trust,Tap_Stand,1.6,,,,Normal,24,685.6,1,0,0
+4/11/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,1.07,0
+4/11/2025,Chipata,Water Trust,Tap_Stand,1.4,,,,Normal,24,685.6,1,1.07,1
+4/11/2025,Matero,LWSSC,Reservoir,2.4,7.2,1.28,0,Normal,16,3933,1,1.07,0
+4/12/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+4/12/2025,Chipata,Water Trust,Tap_Stand,1.0 ,,,,Normal,24,685.6,1,0,0
+4/13/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+4/13/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,0,0
+4/14/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0.23,0
+4/14/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,685.6,1,0.23,0
+4/15/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,1
+4/15/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,685.6,1,0,0
+4/16/2025,Chaisa,Water Trust,Tap_Stand,0.7,,,,Normal,18,64856,1,0,0
+4/16/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,0
+4/17/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+4/17/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,0
+4/18/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+4/18/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,0
+4/19/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+4/20/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+4/21/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+4/22/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0.86,0
+4/23/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+4/24/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,5.99,0
+4/24/2025,Matero,LWSSC,Reservoir,1.0 ,7.3,1.71,0,Normal,16,3933,1,5.99,0
+4/29/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0.69,0
+4/30/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+5/1/2025,Chaisa,Water Trust,Tank,0.6,,,,Normal,18,64856,1,0,0
+5/1/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,2
+5/2/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,1
+5/2/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,0
+5/3/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+5/3/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,685.6,1,0,1
+5/4/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+5/4/2025,Chipata,Water Trust,Tap_Stand,0.8 ,,,,Normal,24,685.6,1,0,0
+5/5/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+5/5/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,0,0
+5/6/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+5/6/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,0,0
+5/7/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0.67,0
+5/7/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0.67,0
+5/8/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+5/8/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,685.6,1,0,0
+5/9/2025,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,0
+5/9/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,685.6,1,0,1
+5/9/2025,Matero,LWSSC,Reservoir,0.6,7.2,1.94,0,Normal,16,3933,1,0,0
+5/10/2025,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,0
+5/11/2025,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,0
+5/12/2025,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,0
+5/13/2025,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,0
+5/14/2025,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,0
+5/15/2025,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,0
+5/15/2025,Matero,LWSSC,Reservoir,0.6,,,,Normal,16,3933,1,0,0
+5/16/2025,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,0
+5/17/2025,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,0
+5/18/2025,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,0
+5/19/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+5/20/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+5/21/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+5/22/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+5/22/2025,Matero,LWSSC,Reservoir,1.0 ,,,0,Normal,16,3933,1,0,0
+5/23/2025,Chaisa,Water Trust,Tank,0.9,,,,Normal,18,64856,1,0,0
+5/24/2025,Chaisa,Water Trust,Tank,0.7,,,,Normal,18,64856,1,0,0
+5/25/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+5/26/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+5/27/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+5/28/2025,Chaisa,Water Trust,Tank,0.7,,,,Normal,18,64856,1,0,0
+5/29/2025,Chaisa,Water Trust,Tank,0.8,,,,Normal,18,64856,1,0,0
+5/29/2025,Matero,LWSSC,Reservoir,1.4,7.4,2.17,0,Normal,16,3933,1,0,0
+5/31/2025,Chaisa,Water Trust,Tank,1.0 ,,,,Normal,18,64856,1,0,0
+6/3/2025,Matero,LWSSC,Reservoir,1.0 ,7.2,2.71,0,Normal,16,3933,1,0,0
+6/5/2025,Matero,LWSSC,Reservoir,1.0 ,,,,Normal,16,3933,1,0,0
+6/10/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,0
+6/11/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,0
+6/12/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,685.6,1,0,0
+6/12/2025,Matero,LWSSC,Reservoir,1.0 ,7.4,1.47,0,Normal,16,3933,1,0,0
+6/13/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,0,0
+6/14/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,1
+6/15/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,685.6,1,0,0
+6/16/2025,Chipata,Water Trust,Tap_Stand,0.0 ,,,,Normal,24,685.6,1,0,0
+6/17/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,0,0
+6/17/2025,Matero,LWSSC,Reservoir,0.6,7.4,2.95,0,Normal,16,3933,1,0,0
+6/18/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,685.6,1,0,0
+6/21/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,0,0
+6/22/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,1
+6/23/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,0,1
+6/23/2025,Matero,LWSSC,Reservoir,0.5,7.2,6.44,0,Normal,16,3933,1,0,1
+6/24/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,0,0
+6/26/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,685.6,1,0,0
+6/27/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,0,0
+6/27/2025,Matero,LWSSC,Reservoir,1.0 ,7.6,2.16,0,Normal,16,3933,1,0,0
+6/28/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,685.6,1,0,0
+6/29/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,0
+6/30/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,0,0
+7/1/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,0
+7/2/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,685.6,1,0,0
+7/2/2025,Matero,LWSSC,Reservoir,1.0 ,7.6,0.79,0,Normal,16,3933,1,0,0
+7/3/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,685.6,1,0,0
+7/4/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,0,0
+7/5/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,0
+7/6/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,0
+7/7/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,0
+7/8/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,0,0
+7/9/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,0
+7/10/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,0,0
+7/10/2025,Matero,LWSSC,Reservoir,0.5 ,7.2,0.84,0,Normal,16,3933,1,0,0
+7/11/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,685.6,1,0,0
+7/11/2025,Matero,LWSSC,Reservoir,0.6,7.2,1.35,0,Normal,16,3933,1,0,0
+7/12/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,0
+7/13/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,685.6,1,0,0
+7/14/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,0,0
+7/15/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,0
+7/16/2025,Chipata,Water Trust,Tap_Stand,0.2,,,,Normal,24,685.6,1,0,0
+7/17/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,685.6,1,0,1
+7/18/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,685.6,1,0,0
+7/19/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,685.6,1,0,1
+7/20/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,9
+7/21/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,3
+7/21/2025,Matero,LWSSC,Reservoir,1.5,,,,Normal,16,3933,1,0,0
+7/22/2025,Chipata,Water Trust,Tap_Stand,0.2,,,,Normal,24,685.6,1,0,0
+7/23/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,0
+7/23/2025,Matero,LWSSC,Reservoir,1.0 ,7.2,1.17,0,Normal,16,3933,1,0,0
+7/24/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,0
+7/25/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,0
+7/26/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,0
+7/27/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,0,0
+7/28/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,0
+7/29/2025,Chipata,Water Trust,Tap_Stand,0.2,,,,Normal,24,685.6,1,0,1
+7/30/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,0,0
+7/30/2025,Matero,LWSSC,Reservoir,1.5 ,7.4,1.49,0,Normal,16,3933,1,0,0
+7/31/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,685.6,1,0,0
+8/1/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,2
+8/2/2025,Chipata,Water Trust,Tap_Stand,2.0 ,,,,Normal,24,685.6,1,0,8
+8/3/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,0,0
+8/4/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,685.6,1,0,0
+8/5/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,0,0
+8/6/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,0
+8/6/2025,Matero,LWSSC,Reservoir,1.5,,,,Normal,16,3933,1,0,0
+8/7/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,685.6,1,0,0
+8/8/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,0,0
+8/9/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,0
+8/10/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,0,0
+8/11/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,0
+8/12/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,0
+8/13/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,0,0
+8/14/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,1
+8/15/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,0,0
+8/15/2025,Matero,LWSSC,Reservoir,1.0 ,,,,Normal,16,3933,1,0,0
+8/16/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,0
+8/17/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,0
+8/18/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,0
+8/19/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,685.6,1,0,0
+8/19/2025,Matero,LWSSC,Reservoir,1.5 ,7.4,1.18,0,Normal,16,3933,1,0,0
+8/20/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,685.6,1,0,0
+8/21/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,0,0
+8/22/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,685.6,1,0,0
+8/22/2025,Matero,LWSSC,Reservoir,0.6,7.4,2.7,0,Normal,16,3933,1,0,0
+8/23/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,685.6,1,0,0
+8/24/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,685.6,1,0,0
+8/25/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,0
+8/26/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,0
+8/27/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,685.6,1,0,0
+8/27/2025,Matero,LWSSC,Reservoir,0.5,7.6,1.32,0,Normal,16,3933,1,0,0
+8/28/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,0,0
+8/29/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,0,0
+8/30/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,0,0
+9/1/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,721.6,1,0,0
+9/2/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,728.6,1,0,0
+9/2/2025,Matero,LWSSC,Reservoir,1.0 ,7.54,0.63,0,Normal,16,3933,1,0,0
+9/3/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,732.8,1,0,0
+9/4/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,652.2,1,0.49,0
+9/4/2025,Matero,LWSSC,Reservoir,0.8 ,7.4,1.91,0,Normal,16,3933,1,0.49,0
+9/5/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,735.1,1,0,0
+9/6/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,684.2,1,0,0
+9/7/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,741.9,1,0,0
+9/8/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,707.7,1,0,1
+9/9/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,727,1,0,0
+9/9/2025,Matero,LWSSC,Reservoir,0.8,,,0,Normal,16,3933,1,0,0
+9/10/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,601.7,1,0,0
+9/11/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,660.3,1,0,0
+9/11/2025,Matero,LWSSC,Reservoir,0.2,7.4,3.17,0,Normal,16,3933,1,0,0
+9/12/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,645.2,1,0,0
+9/13/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,801.2,1,0,0
+9/14/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,611.4,1,0,1
+9/15/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,534.2,1,0,2
+9/16/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,700.3,1,0,10
+9/16/2025,Matero,LWSSC,Reservoir,0.5,7.4,3.82,0,Normal,16,3933,1,0,0
+9/17/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,647.1,1,0,0
+9/18/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,620,1,0,0
+9/19/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,641,1,0.94,0
+9/19/2025,Matero,LWSSC,Reservoir,0.6,7.4,3.65,0,Normal,16,3933,1,0.94,0
+9/20/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,690.8,1,0,1
+9/21/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,584.4,1,0,0
+9/22/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,597.7,1,0.78,0
+9/23/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,622.4,1,0,0
+9/24/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,605.5,1,0,0
+9/24/2025,Matero,LWSSC,Reservoir,0.7,7.4,4.26,0,Normal,16,3933,1,0,0
+9/25/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,600.4,1,0,0
+9/26/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,418.6,1,0,0
+9/27/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,550.8,1,0,0
+9/28/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,818.6,1,0,0
+9/29/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,796.4,1,0,0
+9/30/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,896.8,1,0,0
+10/1/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,711.8,1,0,0
+10/1/2025,Matero,LWSSC,Reservoir,0.2,7.4,4.44,0,Normal,16,3933,1,0,0
+10/2/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,798.1,1,0,0
+10/3/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,723.6,1,0,0
+10/3/2025,Matero,LWSSC,Reservoir,0.6,7.2,4.97,0,Normal,16,3933,1,0,0
+10/4/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,815.7,1,0,1
+10/5/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,678,1,0,7
+10/6/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,598.1,1,0,8
+10/7/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,509.5,1,0,2
+10/8/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,641.7,1,0,0
+10/9/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,618.5,1,0,0
+10/10/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,561.1,1,0,0
+10/11/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,614.3,1,0,0
+10/12/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,725.2,1,0,0
+10/13/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,698,1,0,0
+10/14/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,563.3,1,0,0
+10/15/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,762.7,1,0,1
+10/15/2025,Matero,LWSSC,Reservoir,0.8,7.2,3.75,0,Normal,16,3933,1,0,0
+10/16/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,624.2,1,0,0
+10/17/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,806.1,1,0,0
+10/18/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,475.7,1,0,0
+10/19/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,930.7,1,0,0
+10/20/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,629.3,1,0,0
+10/21/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,588.9,1,1.76,0
+10/22/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,580.3,1,0,0
+10/22/2025,Matero,LWSSC,Reservoir,0.5,7.4,4.06,0,Normal,16,3933,1,0,0
+10/23/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,556.3,1,0,1
+10/24/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,678,1,0,0
+10/25/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,702.8,1,0,0
+10/26/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,6449.9,1,0,0
+10/27/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,741.9,1,0,0
+10/28/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,630.1,1,0,1
+10/29/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,587.5,1,0,0
+10/29/2025,Matero,LWSSC,Reservoir,0.2,7.4,4.06,0,Normal,16,3933,1,0,0
+10/30/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,362.3,1,0,1
+10/31/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,117.3,1,0,0
+11/1/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,0,0
+11/2/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,11.11,1
+11/3/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,374.8,1,4.51,6
+11/4/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,222.9,1,6.57,3
+11/5/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,410.2,1,0,0
+11/5/2025,Matero,LWSSC,Reservoir,0.2,7.4,4.02,0,Normal,16,3933,1,0,2
+11/6/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,509.4,1,0,1
+11/7/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,224.3,1,0,0
+11/8/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,28.8,1,1.09,0
+11/9/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,374.3,1,4.06,0
+11/10/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,245.9,1,0,12
+11/11/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,61.7,1,0,4
+11/12/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,61.7,1,0,0
+11/13/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,143.9,1,0,1
+11/14/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,334.3,1,0,0
+11/15/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,458.6,1,0,0
+11/16/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,493.0 ,1,0,0
+11/17/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,711.6,1,40.99,0
+11/17/2025,Matero,LWSSC,Reservoir,1.2,7.4,3.04,0,Normal,16,3933,1,40.99,0
+11/18/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,646.7,1,55.72,1
+11/19/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,300.9,1,4.19,0
+11/20/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,300.9,1,0,0
+11/21/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,529.8,1,0,7
+11/22/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,742.6,1,0,4
+11/22/2025,Matero,LWSSC,Reservoir,0.8,,,,Normal,16,3933,1,0,13
+11/23/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,580.9,1,0,1
+11/24/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,669.4 ,1,0,2
+11/25/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,661.6 ,1,0,0
+11/26/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,646.9,1,17.5,0
+11/27/2025,Chipata,Water Trust,Tap_Stand,0.7,,,,Normal,24,813.1,1,4.82,1
+11/28/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.3 ,1,0,1
+11/29/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,821.6,1,0,0
+11/30/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,71.8,1,5.09,0
+12/1/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,0
+12/2/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,5.45,1
+12/2/2025,Matero,LWSSC,Reservoir,2.0 ,7.4,1.56,0,Normal,16,3933,1,5.45,2
+12/3/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,9.3,0
+12/4/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,685.6,1,0,0
+12/5/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,685.6,1,12.93,0
+12/5/2025,Matero,LWSSC,Reservoir,1.2,7.4,0.85,0,Normal,16,3933,1,12.93,1
+12/6/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,685.6,1,0,1
+12/7/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,0,2
+12/8/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,45.99,5
+12/9/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,3.28,3
+12/10/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,56.42,0
+12/11/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,18.18,0
+12/11/2025,Matero,LWSSC,Reservoir,0.8,,,0,Normal,16,3933,1,18.18,8
+12/12/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,18.73,9
+12/13/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,3.8,5
+12/14/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,17.53,12
+12/15/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,6
+12/16/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,5.56,6
+12/17/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,3.68,0
+12/18/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,685.6,1,0,3
+12/18/2025,Matero,LWSSC,Reservoir,0.8 ,7,0.76,0,Normal,16,3933,1,0,5
+12/19/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,7.65,1
+12/20/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,685.6,1,5.54,1
+12/21/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,0
+12/22/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,9.93,0
+12/23/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,50.39,0
+12/24/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,11.37,1
+12/25/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,3.19,0
+12/26/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,685.6,1,16.91,2
+12/27/2025,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,685.6,1,45.86,1
+12/28/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,51.82,18
+12/29/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,9.32,6
+12/30/2025,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,685.6,1,0,1
+12/31/2025,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,685.6,1,0,2
+1/1/2026,Chipata,Water Trust,Tap_Stand,0.2,,,,Normal,24,711.3,1,0,9
+1/2/2026,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,769.6,1,15.45,0
+1/3/2026,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,767.5,1,0,0
+1/4/2026,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,158.2,1,0,0
+1/5/2026,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,165.4,1,0,0
+1/5/2026,Matero,LWSSC,Reservoir,1.5,,,0,Normal,16,3933,1,0,10
+1/6/2026,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,609.9,1,0,2
+1/7/2026,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,664.7,1,43.48,2
+1/8/2026,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,440.4,1,23.49,0
+1/9/2026,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,663.5,1,13.81,0
+1/10/2026,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,834.6,1,3.95,1
+1/11/2026,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,848.2,1,0,7
+1/12/2026,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,555.4,1,13.15,12
+1/13/2026,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,902.5,1,0,7
+1/14/2026,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,647.2,1,6.42,6
+1/14/2026,Matero,LWSSC,Reservoir,0.8 ,,,0,Normal,16,3933,1,6.42,1
+1/15/2026,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,977.1,1,15.54,0
+1/16/2026,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,1003.1,1,34.88,0
+1/17/2026,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,1087.9,1,0,1
+1/18/2026,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,679.3,1,31.71,1
+1/19/2026,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,692.4,1,23.91,0
+1/20/2026,Chipata,Water Trust,Tap_Stand,0.8,,,,Normal,24,896.7,1,11.43,7
+1/21/2026,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,843.0 ,1,11.75,5
+1/22/2026,Chipata,Water Trust,Tap_Stand,0.6,,,,Normal,24,677.0 ,1,15.63,6
+1/23/2026,Chipata,Water Trust,Tap_Stand,0.4,,,,Normal,24,965.7,1,16.76,6
+,,,,,,,,,,,,,
+,,,,,,,,,,,,,
+,,,,,,,,,,,,,
+,,,,,,,,,,,,,
+,,,,,,,,,,,,, 
